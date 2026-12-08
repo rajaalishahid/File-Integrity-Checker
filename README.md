@@ -41,4 +41,10 @@ The program will detect that the file has been changed.
 
 ---
 
-## Project Structure
+## Limitations
+
+This is an educational integrity-checking demonstration. A hash comparison detects differences but does not establish who modified a file or whether a modification is malicious. Production monitoring requires a trusted baseline and an appropriate cryptographic hash.
+
+## Author
+
+[Raja Ali Shahid](https://github.com/rajaalishahid)
